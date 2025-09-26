@@ -1,0 +1,13 @@
+{
+  "name": "my-transaction-backend",
+  "version": "1.0.0",
+  "description": "Backend API untuk aplikasi kasir",
+  "main": "App.js",
+  "scripts": {
+    "start": "json-server --watch db.json --port 3004",
+    "dev": "json-server --watch db.json --port 3004 --delay 0"
+  },
+  "dependencies": {
+    "json-server": "^0.17.4"
+  }
+}

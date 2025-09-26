@@ -1,0 +1,112 @@
+{
+  "categories": [
+    {
+      "id": "1",
+      "nama": "Makanan"
+    },
+    {
+      "id": "2",
+      "nama": "Minuman"
+    },
+    {
+      "id": "3",
+      "nama": "Cemilan"
+    }
+  ],
+  "product": [
+    {
+      "id": "1",
+      "kode": "K-01",
+      "nama": "Bakso",
+      "harga": 10000,
+      "is_ready": true,
+      "stok": 20,
+      "gambar": "bakso.jpg",
+      "category": {
+        "id": 1,
+        "nama": "Makanan"
+      }
+    },
+    {
+      "id": "2",
+      "kode": "K-02",
+      "nama": "Lontong Kari",
+      "harga": 15000,
+      "is_ready": true,
+      "stok": 15,
+      "gambar": "lontong-kari.jpg",
+      "category": {
+        "id": 1,
+        "nama": "Makanan"
+      }
+    },
+    {
+      "id": "3",
+      "kode": "K-03",
+      "nama": "Mie Ayam Bakso",
+      "harga": 15000,
+      "is_ready": true,
+      "stok": 10,
+      "gambar": "mie-ayam-bakso.jpg",
+      "category": {
+        "id": 1,
+        "nama": "Makanan"
+      }
+    },
+    {
+      "id": "4",
+      "kode": "K-04",
+      "nama": "Sate Ayam",
+      "harga": 12000,
+      "is_ready": true,
+      "stok": 30,
+      "gambar": "sate-ayam.jpg",
+      "category": {
+        "id": 1,
+        "nama": "Makanan"
+      }
+    },
+    {
+      "id": "5",
+      "kode": "K-05",
+      "nama": "Mie Goreng",
+      "harga": 12000,
+      "is_ready": true,
+      "stok": 10,
+      "gambar": "mie-goreng.jpg",
+      "category": {
+        "id": 1,
+        "nama": "Makanan"
+      }
+    },
+    {
+      "id": "6",
+      "kode": "K-06",
+      "nama": "Nasi Goreng",
+      "harga": 12000,
+      "is_ready": true,
+      "stok": 10,
+      "gambar": "nasi-goreng.jpg",
+      "category": {
+        "id": 1,
+        "nama": "Makanan"
+      }
+    },
+    {
+      "id": "7",
+      "kode": "K-07",
+      "nama": "Nasi Goreng",
+      "harga": 12000,
+      "is_ready": true,
+      "stok": 10,
+      "gambar": "nasi-goreng.jpg",
+      "category": {
+        "id": 1,
+        "nama": "Makanan"
+      }
+    }
+  ],
+  "keranjang": [],
+  "transaksi": [],
+  "pesanan": []
+}
